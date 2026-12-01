@@ -1,5 +1,5 @@
 ---
-title: Technical Assignment 3
+title: Technical Assignment 3 - Story Map Demo
 order: 10
 part: Assignments
 ---
