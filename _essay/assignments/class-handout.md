@@ -43,11 +43,10 @@ How do different aspects of these categories reflect and/or reproduce colonialis
 What does Risam say about the idea of disruption?   
  
 > “In this context, postcolonial digital humanities is not positioned against digital humanities. Rather, it exists in the flexible spaces between “digital” and “humanities.”” (Risam 16)
->
 
 ### *Part 3: Discussing the concrete examples* 
 > “Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections”
-> 
+
 &nbsp;&nbsp; :star: *What was the goal of this project?*
 &nbsp;&nbsp; :star: *What was the process?*
 &nbsp;&nbsp; :star: *What were the results?*  
@@ -55,14 +54,14 @@ What does Risam say about the idea of disruption?
  
 #### *Other examples from Patricia Murrieta-Flores & Shanmugapriya (2026)* 
 
-##### 1. Modelling Oral Narratives in Central Veracruz, Mexico - A Digital Itinerant Community-Based Library/Museum  
- -Co-created archive of Nahuatl oral narratives  
-##### 2. Mapping the Intangible: Challenges and Innovations in the Spatial Analysis of Purulia Chhau 
- -“Interpretive performance mapping”: mapping performances of community based dance troupes in West-Bengal over the year, using ethnography, GIS, and “local spatial categories.” 
-##### 3. A Digital Collection for a Coahuiltecan Ethnohistory 
- -Used OCR, text mining, GIS, and network visualization to build a digital archive connecting religious records to Coahuiltecan-speaking nations in north Mexico  
-##### 4. Interpretive Digital Humanities: Social Worlds of Orality, Visual Communication, and Cultural Practice  
- -Uses “visual and word embeddings, clustering, and minimum spanning tree visualizations” with materials from the Technique du peuple annamite (Kỹ thuật của người annam) archive  
+##### 1. Modelling Oral Narratives in Central Veracruz, Mexico - A Digital Itinerant Community-Based Library/Museum<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-Co-created archive of Nahuatl oral narratives
+ ##### 2. Mapping the Intangible: Challenges and Innovations in the Spatial Analysis of Purulia Chhau<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-“Interpretive performance mapping”: mapping performances of community based dance troupes in West-Bengal over the year, using ethnography, GIS, and “local spatial categories.” 
+##### 3. A Digital Collection for a Coahuiltecan Ethnohistory<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-Used OCR, text mining, GIS, and network visualization to build a digital archive connecting religious records to Coahuiltecan-speaking nations in north Mexico  
+##### 4. Interpretive Digital Humanities: Social Worlds of Orality, Visual Communication, and Cultural Practice<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-Uses “visual and word embeddings, clustering, and minimum spanning tree visualizations” with materials from the Technique du peuple annamite (Kỹ thuật của người annam) archive  
 
 
 ### Part 4: Pair and Share – How would you define decolonial / postcolonial / anticolonial, and how are these different? How does the impact of colonialism and these alternative strategies resonate with your field or work (or not)?  
