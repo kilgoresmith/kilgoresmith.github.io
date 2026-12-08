@@ -11,7 +11,7 @@ Maggie Matheson & Michael Smith
  
 Learning Objective: Understand the impact of colonialism on the digital cultural record and how scholars can utilize innovative methods that disrupt these epistemologies  
  
-Key Terms:  
+*Key Terms*:  
 **Digital Cultural Record** refers to how cultural features are digitized, preserved, and circulated online  
 Data are units of information. 
 
