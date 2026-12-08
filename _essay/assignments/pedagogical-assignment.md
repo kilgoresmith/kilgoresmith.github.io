@@ -6,7 +6,7 @@ part: Assignments
 
 DH Intro Kepler.gl Presentation Lesson Plan
 
-Downloadable PDF of this Lesson Plan
+![Downloadable PDF of this Lesson Plan](dh_8991_Hall_Park_Smith_Kepler_Workshop_Planning.pdf)
 
 Autumn Hall, Ken Park, Michael Smith 
 
