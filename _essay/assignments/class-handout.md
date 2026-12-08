@@ -4,8 +4,8 @@ order: 1
 part: Assignments
 ---
 ## Intro to Digital Humanities - “Data, Archives, & Power” 
-## Maggie Matheson & Michael Smith 
-### September 1, 2026
+Maggie Matheson & Michael Smith 
+September 1, 2026
  
 *Learning Objective*: Understand the impact of colonialism on the digital cultural record and how scholars can utilize innovative methods that disrupt these epistemologies  
  
