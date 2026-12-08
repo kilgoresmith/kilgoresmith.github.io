@@ -65,27 +65,27 @@ Drawback: no open dataset for download
 
 Drawback: no open dataset for download, commercial site? 
 
-(African American Poetry: A Digital Anthology)[https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/index] 
+[African American Poetry: A Digital Anthology](https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/index) 
 
-(Amardeep Singh, Ed. African American Poetry: A Digital Anthology. Lehigh University, 2024.)[https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/index]
+[Amardeep Singh, Ed. African American Poetry: A Digital Anthology. Lehigh University, 2024.](https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/index)
 
 
 
-Exploring Datasets 1: (Books of Poetry by Black Poets Published by Decade)[https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/exploring-datasets-1-books-of-poetry-by-black-poets-published-by-decade] 
+Exploring Datasets 1: [Books of Poetry by Black Poets Published by Decade](https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/exploring-datasets-1-books-of-poetry-by-black-poets-published-by-decade)
 
-Exploring Datasets 2: (Mapping African American Poetry, 1850-1944)[https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/mapping-african-american-poetry-1850-1944]
+Exploring Datasets 2: [Mapping African American Poetry, 1850-1944](https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/mapping-african-american-poetry-1850-1944)
 
-Exploring Datasets 3: (Gender and African American Poetry in the Archives)[https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/exploring-datasets-3-gender-and-african-american-poetry-in-the-archives]
+Exploring Datasets 3: [Gender and African American Poetry in the Archives](https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/exploring-datasets-3-gender-and-african-american-poetry-in-the-archives)
 
 -Project inspired by historical bibliographical work; authors suggest adding a heat map to show density or an animate version showing density over time. 
 
 This dataset for the Gender and African American Poetry in the Archives project is available (for download as .csv)[https://www.responsible-datasets-in-context.com/posts/african-american-periodical-poetry/aa-periodical-poetry.html]
 
-            (Singh, Amardeep, and Kate Hennessey. 2024. “African American Periodical Poetry (1900-1928).” Edited by Melanie Walsh, Anna Preus, Amardeep Singh, Sylvia Fernandez, and Miriam Posner. Responsible Datasets in Context, July 1)[https://www.responsible-datasets-in-context.com/posts/african-american-periodical-poetry/aa-periodical-poetry.html]
+[Singh, Amardeep, and Kate Hennessey. 2024. “African American Periodical Poetry (1900-1928).” Edited by Melanie Walsh, Anna Preus, Amardeep Singh, Sylvia Fernandez, and Miriam Posner. Responsible Datasets in Context, July 1](https://www.responsible-datasets-in-context.com/posts/african-american-periodical-poetry/aa-periodical-poetry.html)
 
 List of sources for data for teaching DH: 
 
-(Responsible Datasets)[https://scholarslab.lib.virginia.edu/blog/interesting-digital-humanities-data-sources/]
+[Responsible Datasets](https://scholarslab.lib.virginia.edu/blog/interesting-digital-humanities-data-sources/)
 
 See Zotero folder for the 10 sources for the shared Zotero for the pedagogy presentation 
 
