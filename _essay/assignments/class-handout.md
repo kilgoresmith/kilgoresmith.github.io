@@ -48,10 +48,10 @@ What does Risam say about the idea of disruption?
 ### *Part 3: Discussing the concrete examples* 
 > “Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections”
 > 
-&nbsp;&nbsp;:star:*What was the goal of this project?*
-&nbsp;&nbsp;:star:*What was the process?*
-&nbsp;&nbsp;:star:*What were the results?*  
-&nbsp;&nbsp;:star:*What are the next steps?*  
+&nbsp;&nbsp; :star: *What was the goal of this project?*
+&nbsp;&nbsp; :star: *What was the process?*
+&nbsp;&nbsp; :star: *What were the results?*  
+&nbsp;&nbsp; :star: *What are the next steps?*  
  
 #### *Other examples from Patricia Murrieta-Flores & Shanmugapriya (2026)* 
 
