@@ -4,4 +4,4 @@ order: 1
 part: Assignments
 ---
 
-[STUDY GUIDE](http://kilgoresmith.github.io/assets/img/intro_to_dh_week_2_matheson_smith_study_guide.jpg)
+[STUDY GUIDE](http://kilgoresmith.github.io/assets/img/intro_dh_week_2_matheson_smith_study_guide.pdf)
