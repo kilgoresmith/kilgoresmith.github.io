@@ -6,6 +6,8 @@ part: Assignments
 
 DH Intro Kepler.gl Presentation Lesson Plan
 
+Downloadable PDF of this Lesson Plan
+
 Autumn Hall, Ken Park, Michael Smith 
 
 Nov 19, 2026 
