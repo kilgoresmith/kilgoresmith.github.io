@@ -6,7 +6,9 @@ part: Assignments
 ## Intro to Digital Humanities - “Data, Archives, & Power” 
 Maggie Matheson & Michael Smith 
 September 1, 2026
- 
+
+[PDF of Class Handout]() 
+
 ***Learning Objective***: Understand the impact of colonialism on the digital cultural record and how scholars can utilize innovative methods that disrupt these epistemologies  
  
 <ins>**Key Terms**<ins>:
@@ -47,10 +49,10 @@ What does Risam say about the idea of disruption?
 *Part 3: Discussing the concrete examples* 
 > “Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections”
 
-&nbsp;&nbsp; :star: *What was the goal of this project?*
-&nbsp;&nbsp; :star: *What was the process?*
-&nbsp;&nbsp; :star: *What were the results?*  
-&nbsp;&nbsp; :star: *What are the next steps?*  
+&nbsp;&nbsp;*What was the goal of this project?*
+&nbsp;&nbsp;*What was the process?*
+&nbsp;&nbsp;*What were the results?*
+&nbsp;&nbsp;*What are the next steps?*  
  
 #### *Other examples from Patricia Murrieta-Flores & Shanmugapriya (2026)* 
 
@@ -70,7 +72,6 @@ What does Risam say about the idea of disruption?
 
 [PDF of study guide below](http://kilgoresmith.github.io/assets/img/intro_dh_week_2_matheson_smith_study_guide.pdf)
 
-  
 *1) Patricia Murrieta-Flores, et al, Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections, STAR: Science & Technology of Archaeological Research, 11:1 (2025)* 
   
 &nbsp;&nbsp;This article is more “hack” and “stack” than “yack.” The authors described the development and use of “(1) a historical document classifier using and Support Vector Machines (SVMs), and (2) Handwritten Text Recognition (HTR) models trained on 16th- and 17th-centurySpanish manuscripts via Transkribus” (1) for colonial Spanish documents.” Aims to make massive amounts (ie., millions of pages of) previously inaccessible archival materials readable, which due to penmanship, terminology, languages, conventions, etc, needs highly specialized knowledge to decipher.  
