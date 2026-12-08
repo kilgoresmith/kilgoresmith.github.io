@@ -12,7 +12,7 @@ Maggie Matheson & Michael Smith
 Learning Objective: Understand the impact of colonialism on the digital cultural record and how scholars can utilize innovative methods that disrupt these epistemologies  
  
 Key Terms:  
-Digital Cultural Record refers to how cultural features are digitized, preserved, and circulated online  
+*Digital Cultural Record* refers to how cultural features are digitized, preserved, and circulated online  
 Data are units of information. 
 Cultural Analytics is the use of large-scale computational methods for humanistic inquiry. 
 Handwritten Text Recognition (HTR) is the machine reading of handwritten manuscripts, as distinct from OCR (Optical Character Recognition), which is machine reading of text.  
