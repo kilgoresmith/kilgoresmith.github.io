@@ -24,7 +24,7 @@ Data are units of information.
 
 **Transkribus** is a platform that allows users to develop their own model for HTR in different languages, scripts, etc.  
  
-### *Part 1: What are the structural problems in the digital cultural records?*  
+*Part 1: What are the structural problems in the digital cultural records?*  
 &nbsp;&nbsp;Using both Roopika Risam (2018) and the introduction to the special issue of the Journal of Cultural Analytics (Patricia Murrieta-Flores & Shanmugapriya 2026), think about the ways in which the impact of racism and colonialism becomes legible in digital humanities, such as:  
 
 &nbsp;&nbsp;*Epistemological methodologies*,<br> 
@@ -39,12 +39,12 @@ Data are units of information.
 
 How do different aspects of these categories reflect and/or reproduce colonialism in the digital world?  
 
-### *Part 2: What are the conceptual moves to decolonize DH?*  
+*Part 2: What are the conceptual moves to decolonize DH?*  
 What does Risam say about the idea of disruption?   
  
 > “In this context, postcolonial digital humanities is not positioned against digital humanities. Rather, it exists in the flexible spaces between “digital” and “humanities.”” (Risam 16)
 
-### *Part 3: Discussing the concrete examples* 
+*Part 3: Discussing the concrete examples* 
 > “Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections”
 
 &nbsp;&nbsp; :star: *What was the goal of this project?*
@@ -56,7 +56,7 @@ What does Risam say about the idea of disruption?
 
 ##### 1. Modelling Oral Narratives in Central Veracruz, Mexico - A Digital Itinerant Community-Based Library/Museum<br>
 &nbsp;&nbsp;&nbsp;&nbsp;-Co-created archive of Nahuatl oral narratives
- ##### 2. Mapping the Intangible: Challenges and Innovations in the Spatial Analysis of Purulia Chhau<br>
+##### 2. Mapping the Intangible: Challenges and Innovations in the Spatial Analysis of Purulia Chhau<br>
 &nbsp;&nbsp;&nbsp;&nbsp;-“Interpretive performance mapping”: mapping performances of community based dance troupes in West-Bengal over the year, using ethnography, GIS, and “local spatial categories.” 
 ##### 3. A Digital Collection for a Coahuiltecan Ethnohistory<br>
 &nbsp;&nbsp;&nbsp;&nbsp;-Used OCR, text mining, GIS, and network visualization to build a digital archive connecting religious records to Coahuiltecan-speaking nations in north Mexico  
