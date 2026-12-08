@@ -38,7 +38,7 @@ How do different aspects of these categories reflect and/or reproduce colonialis
 Part 2: What are the conceptual moves to decolonize DH?  
 What does Risam say about the idea of disruption?   
  
-“In this context, postcolonial digital humanities is not positioned against digital humanities. Rather, it exists in the flexible spaces between “digital” and “humanities.”” (Risam 16) 
+> “In this context, postcolonial digital humanities is not positioned against digital humanities. Rather, it exists in the flexible spaces between “digital” and “humanities.”” (Risam 16) 
 Part 3: Discussing the concrete examples 
 “Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections” 
 What was the goal of this project?  
