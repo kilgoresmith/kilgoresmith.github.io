@@ -1,5 +1,5 @@
 ---
-title: Can machine learning be applied to data injustice?
+title: Blog post 1 - Can machine learning be applied to data injustice?
 order: 3
 part: Assignments
 ---
