@@ -1,5 +1,5 @@
 ---
-title: LLMs in the preparation, analysis and presentation of hand-written Tibetan literature from the Himalayas
+title: Blog Post 2 - LLMs in the preparation, analysis and presentation of hand-written Tibetan literature from the Himalayas
 order: 4
 part: Assignments
 ---
