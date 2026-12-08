@@ -24,17 +24,17 @@ Data are units of information.
 **Transkribus** is a platform that allows users to develop their own model for HTR in different languages, scripts, etc.  
  
 ### *Part 1: What are the structural problems in the digital cultural records?*  
-Using both Roopika Risam (2018) and the introduction to the special issue of the Journal of Cultural Analytics (Patricia Murrieta-Flores & Shanmugapriya 2026), think about the ways in which the impact of racism and colonialism becomes legible in digital humanities, such as:  
+&nbsp;&nbsp;Using both Roopika Risam (2018) and the introduction to the special issue of the Journal of Cultural Analytics (Patricia Murrieta-Flores & Shanmugapriya 2026), think about the ways in which the impact of racism and colonialism becomes legible in digital humanities, such as:  
 
-  *Epistemological methodologies* 
-  *Universalizing vs local* 
-  *Technical vs analytic actions* 
-  *Resources*
-  *Utility of DH*  
-  *Technical tools*  
-  *Governance and ownership* 
-  *Digital landscape*
-  *Sustainability*
+&nbsp;&nbsp;*Epistemological methodologies* 
+&nbsp;&nbsp;*Universalizing vs local* 
+&nbsp;&nbsp;*Technical vs analytic actions* 
+&nbsp;&nbsp;*Resources*
+&nbsp;&nbsp;*Utility of DH*  
+&nbsp;&nbsp;*Technical tools*  
+&nbsp;&nbsp;*Governance and ownership* 
+&nbsp;&nbsp;*Digital landscape*
+&nbsp;&nbsp;*Sustainability*
 
 How do different aspects of these categories reflect and/or reproduce colonialism in the digital world?  
 
@@ -42,24 +42,25 @@ How do different aspects of these categories reflect and/or reproduce colonialis
 What does Risam say about the idea of disruption?   
  
 > “In this context, postcolonial digital humanities is not positioned against digital humanities. Rather, it exists in the flexible spaces between “digital” and “humanities.”” (Risam 16)
-> 
-*Part 3: Discussing the concrete examples* 
+>
+
+### *Part 3: Discussing the concrete examples* 
 > “Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections”
 > 
-  *What was the goal of this project?*
-  *What was the process?*
-  *What were the results?*  
-  *What are the next steps?*  
+&nbsp;&nbsp;*What was the goal of this project?*
+&nbsp;&nbsp;*What was the process?*
+&nbsp;&nbsp;*What were the results?*  
+&nbsp;&nbsp;*What are the next steps?*  
  
 *Other examples from Patricia Murrieta-Flores & Shanmugapriya (2026)* 
 
-#### 1) Modelling Oral Narratives in Central Veracruz, Mexico - A Digital Itinerant Community-Based Library/Museum  
+##### 1) Modelling Oral Narratives in Central Veracruz, Mexico - A Digital Itinerant Community-Based Library/Museum  
  -Co-created archive of Nahuatl oral narratives  
-#### 2) Mapping the Intangible: Challenges and Innovations in the Spatial Analysis of Purulia Chhau 
+##### 2) Mapping the Intangible: Challenges and Innovations in the Spatial Analysis of Purulia Chhau 
  -“Interpretive performance mapping”: mapping performances of community based dance troupes in West-Bengal over the year, using ethnography, GIS, and “local spatial categories.” 
-#### 3) A Digital Collection for a Coahuiltecan Ethnohistory 
+##### 3) A Digital Collection for a Coahuiltecan Ethnohistory 
  -Used OCR, text mining, GIS, and network visualization to build a digital archive connecting religious records to Coahuiltecan-speaking nations in north Mexico  
-#### 4) Interpretive Digital Humanities: Social Worlds of Orality, Visual Communication, and Cultural Practice  
+##### 4) Interpretive Digital Humanities: Social Worlds of Orality, Visual Communication, and Cultural Practice  
  -Uses “visual and word embeddings, clustering, and minimum spanning tree visualizations” with materials from the Technique du peuple annamite (Kỹ thuật của người annam) archive  
 
 
@@ -74,15 +75,15 @@ What does Risam say about the idea of disruption?
   
 ### *1) Patricia Murrieta-Flores, et al, Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections, STAR: Science & Technology of Archaeological Research, 11:1 (2025)* 
   
-This article is more “hack” and “stack” than “yack.” The authors described the development and use of “(1) a historical document classifier using and Support Vector Machines (SVMs), and (2) Handwritten Text Recognition (HTR) models trained on 16th- and 17th-centurySpanish manuscripts via Transkribus” (1) for colonial Spanish documents.” Aims to make massive amounts (ie., millions of pages of) previously inaccessible archival materials readable, which due to penmanship, terminology, languages, conventions, etc, needs highly specialized knowledge to decipher.  
+&nbsp;&nbsp;This article is more “hack” and “stack” than “yack.” The authors described the development and use of “(1) a historical document classifier using and Support Vector Machines (SVMs), and (2) Handwritten Text Recognition (HTR) models trained on 16th- and 17th-centurySpanish manuscripts via Transkribus” (1) for colonial Spanish documents.” Aims to make massive amounts (ie., millions of pages of) previously inaccessible archival materials readable, which due to penmanship, terminology, languages, conventions, etc, needs highly specialized knowledge to decipher.  
 
-Outcomes: 1) collection of samples of transcribed text for HTR, 2) online tool for classification of 16-17thcentury documents, 3) 4 HTR models to transcribe 4 calligraphic scripts. Better results from training models on a specific script and using the model for the correct script, thus the need for the classifying tool       and the transcribing tool. 
+&nbsp;&nbsp;*Outcomes*: 1) collection of samples of transcribed text for HTR, 2) online tool for classification of 16-17thcentury documents, 3) 4 HTR models to transcribe 4 calligraphic scripts. Better results from training models on a specific script and using the model for the correct script, thus the need for the classifying tool       and the transcribing tool. 
 
-Overall goals: HTR could “democratize” (3) access to collections for the public, “levelling the playing field” for indigenous communities to gain access to information relevant to their own communities’ past. Some colonial documents are important for contemporary legal defense of indigenous lands. 
+&nbsp;&nbsp;*Overall goals*: HTR could “democratize” (3) access to collections for the public, “levelling the playing field” for indigenous communities to gain access to information relevant to their own communities’ past. Some colonial documents are important for contemporary legal defense of indigenous lands. 
 
 Barriers: Poor quality images of digitized texts, overlapping characters. The public’s lack of accessibility and usability of tools. 
 
-Definitions:  
+**Definitions:**  
 
 Handwritten Text Recognition (HTR) – advanced from OCR (Optical Character Recognition), which is machine reading of text. Designed to decipher handwritten manuscripts. 
 
@@ -105,15 +106,14 @@ The four articles examine power structures in archives and collections and means
 
 Ongoing structural challenges: 
 
-1) Resources. Poor physical and digital infrastructure in marginalized communities outside of capitals or wealthy countries.  
+&nbsp;&nbsp;1) Resources. Poor physical and digital infrastructure in marginalized communities outside of capitals or wealthy countries.  
+&nbsp;&nbsp;2) Technical tools. OCR, HTR and LLMs have not been developed or ignore for indigenous languages, which are most in danger of disappearance.  
 
-2) Technical tools. OCR, HTR and LLMs have not been developed or ignore for indigenous languages, which are most in danger of disappearance.  
+&nbsp;&nbsp;3) Epistemological methodologies. Using Western “archival logics” that are decontextualized and standardized (and therefore non-relational) risks “doing epistemic violence” by “reifying, atomizing, and appropriating.”  
 
-3) Epistemological methodologies. Using Western “archival logics” that are decontextualized and standardized (and therefore non-relational) risks “doing epistemic violence” by “reifying, atomizing, and appropriating.”  
+&nbsp;&nbsp;4) Governance and ownership of data are out of the hands of communities.  
 
-4) Governance and ownership of data are out of the hands of communities.  
-
-5) Sustainability. Reliance on institutional or grant driven support causes projects to become inaccessible once funding is gone. 
+&nbsp;&nbsp;5) Sustainability. Reliance on institutional or grant driven support causes projects to become inaccessible once funding is gone. 
 
 The four articles’ interventions are “alternative computational humanities practices grounded in epistemic justice, data sovereignty, and community-driven methodology.” 
 
