@@ -27,15 +27,15 @@ Data are units of information.
 ### *Part 1: What are the structural problems in the digital cultural records?*  
 &nbsp;&nbsp;Using both Roopika Risam (2018) and the introduction to the special issue of the Journal of Cultural Analytics (Patricia Murrieta-Flores & Shanmugapriya 2026), think about the ways in which the impact of racism and colonialism becomes legible in digital humanities, such as:  
 
-&nbsp;&nbsp;*Epistemological methodologies* 
-&nbsp;&nbsp;*Universalizing vs local* 
-&nbsp;&nbsp;*Technical vs analytic actions* 
-&nbsp;&nbsp;*Resources*
-&nbsp;&nbsp;*Utility of DH*  
-&nbsp;&nbsp;*Technical tools*  
-&nbsp;&nbsp;*Governance and ownership* 
-&nbsp;&nbsp;*Digital landscape*
-&nbsp;&nbsp;*Sustainability*
+&nbsp;&nbsp;*Epistemological methodologies*,br> 
+&nbsp;&nbsp;*Universalizing vs local*<br>
+&nbsp;&nbsp;*Technical vs analytic actions*<br>
+&nbsp;&nbsp;*Resources*<br>
+&nbsp;&nbsp;*Utility of DH*<br> 
+&nbsp;&nbsp;*Technical tools*<br>
+&nbsp;&nbsp;*Governance and ownership*<br>
+&nbsp;&nbsp;*Digital landscape*<br>
+&nbsp;&nbsp;*Sustainability*<br>
 
 How do different aspects of these categories reflect and/or reproduce colonialism in the digital world?  
 
