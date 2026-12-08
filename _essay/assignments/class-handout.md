@@ -9,7 +9,7 @@ September 1, 2026
  
 ***Learning Objective***: Understand the impact of colonialism on the digital cultural record and how scholars can utilize innovative methods that disrupt these epistemologies  
  
-<ins>**Key Terms**<ins>:  
+<ins>**Key Terms**<ins>:
 **Digital Cultural Record** refers to how cultural features are digitized, preserved, and circulated online  
 Data are units of information. 
 
