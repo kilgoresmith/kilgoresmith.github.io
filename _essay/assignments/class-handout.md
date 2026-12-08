@@ -14,6 +14,7 @@ Learning Objective: Understand the impact of colonialism on the digital cultural
 Key Terms:  
 **Digital Cultural Record** refers to how cultural features are digitized, preserved, and circulated online  
 Data are units of information. 
+
 **Cultural Analytics** is the use of large-scale computational methods for humanistic inquiry. 
 Handwritten Text Recognition (HTR) is the machine reading of handwritten manuscripts, as distinct from OCR (Optical Character Recognition), which is machine reading of text.  
 Convolutional Neural Networks (CNNs) is a machine deep learning technique allowing high accuracy for HTR (above 90%...).  
