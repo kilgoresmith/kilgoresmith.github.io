@@ -55,10 +55,13 @@ What are the next steps?
 
 1) Modelling Oral Narratives in Central Veracruz, Mexico - A Digital Itinerant Community-Based Library/Museum  
  -Co-created archive of Nahuatl oral narratives  
+
 2) Mapping the Intangible: Challenges and Innovations in the Spatial Analysis of Purulia Chhau 
  -“Interpretive performance mapping”: mapping performances of community based dance troupes in West-Bengal over the year, using ethnography, GIS, and “local spatial categories.” 
+
 3) A Digital Collection for a Coahuiltecan Ethnohistory 
  -Used OCR, text mining, GIS, and network visualization to build a digital archive connecting religious records to Coahuiltecan-speaking nations in north Mexico  
+
 4) Interpretive Digital Humanities: Social Worlds of Orality, Visual Communication, and Cultural Practice  
  -Uses “visual and word embeddings, clustering, and minimum spanning tree visualizations” with materials from the Technique du peuple annamite (Kỹ thuật của người annam) archive  
 
