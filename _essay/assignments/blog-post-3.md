@@ -1,5 +1,5 @@
 ---
-title: The impact of generative AI and LLMs on critical making
+title: Blog Post 3 - The impact of generative AI and LLMs on critical making
 order: 5
 part: Assignments
 ---
