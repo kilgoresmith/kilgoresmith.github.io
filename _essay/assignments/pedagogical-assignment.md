@@ -53,53 +53,51 @@ Use at least 3 use case examples that each of us walk the class through that is 
 
 Example Datasets: 
 
-Use an example from https://opendata.charlottesville.org 
+[Charlottesville City Open Data](https://opendata.charlottesville.org)
 
  
 
-Places of Poetry - https://www.placesofpoetry.org.uk 
+[Places of Poetry](https://www.placesofpoetry.org.uk)
 
 Drawback: no open dataset for download 
-Poetry Atlas - http://www.poetryatlas.com 
+
+[Poetry Atlas](http://www.poetryatlas.com)
 
 Drawback: no open dataset for download, commercial site? 
-African American Poetry: A Digital Anthology.   
 
-Amardeep Singh, Ed. African American Poetry: A Digital Anthology. Lehigh University, 2024. https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/index.  
+(African American Poetry: A Digital Anthology)[https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/index] 
 
-https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/index 
+(Amardeep Singh, Ed. African American Poetry: A Digital Anthology. Lehigh University, 2024.)[https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/index]
 
-Exploring Datasets 1: Books of Poetry by Black Poets Published by Decade 
 
-https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/exploring-datasets-1-books-of-poetry-by-black-poets-published-by-decade 
 
-Exploring Datasets 2: Mapping African American Poetry, 1850-1944 
+Exploring Datasets 1: (Books of Poetry by Black Poets Published by Decade)[https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/exploring-datasets-1-books-of-poetry-by-black-poets-published-by-decade] 
 
-https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/mapping-african-american-poetry-1850-1944 
+Exploring Datasets 2: (Mapping African American Poetry, 1850-1944)[https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/mapping-african-american-poetry-1850-1944]
 
-Exploring Datasets 3: Gender and African American Poetry in the Archives 
+Exploring Datasets 3: (Gender and African American Poetry in the Archives)[https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/exploring-datasets-3-gender-and-african-american-poetry-in-the-archives]
 
-https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/exploring-datasets-3-gender-and-african-american-poetry-in-the-archives 
+-Project inspired by historical bibliographical work; authors suggest adding a heat map to show density or an animate version showing density over time. 
 
-inspired by a previous work; suggests adding a heat map to show density, or an animate  version showing density over time . 
-Dataset available as .csv! https://www.responsible-datasets-in-context.com/posts/african-american-periodical-poetry/aa-periodical-poetry.html 
-            Singh, Amardeep, and Kate Hennessey. 2024. “African American Periodical Poetry (1900-1928).” Edited by Melanie Walsh, Anna Preus, Amardeep Singh, Sylvia Fernandez, and Miriam Posner. Responsible Datasets in Context, July 1. https://www.responsible-datasets-in-context.com/posts/african-american-periodical-poetry/aa-periodical-poetry.html. 
+This dataset for the Gender and African American Poetry in the Archives project is available (for download as .csv)[https://www.responsible-datasets-in-context.com/posts/african-american-periodical-poetry/aa-periodical-poetry.html]
 
-Responsible Datasets - List of sources for data for teaching DH: 
+            (Singh, Amardeep, and Kate Hennessey. 2024. “African American Periodical Poetry (1900-1928).” Edited by Melanie Walsh, Anna Preus, Amardeep Singh, Sylvia Fernandez, and Miriam Posner. Responsible Datasets in Context, July 1)[https://www.responsible-datasets-in-context.com/posts/african-american-periodical-poetry/aa-periodical-poetry.html]
 
-https://scholarslab.lib.virginia.edu/blog/interesting-digital-humanities-data-sources/ 
+List of sources for data for teaching DH: 
 
-10 sources for the shared Zotero for the pedagogy presentation: 
+(Responsible Datasets)[https://scholarslab.lib.virginia.edu/blog/interesting-digital-humanities-data-sources/]
+
+See Zotero folder for the 10 sources for the shared Zotero for the pedagogy presentation 
 
 Kepler site 
 Use cases 
 Open source 
 https://youtu.be/0G8tiGd7RBQ?si=zSFmgQHTvabgIygU 
 
-https://guides.library.cornell.edu/dataden/openrefine  
+(Open Refine)[https://guides.library.cornell.edu/dataden/openrefine]
 
-https://leadr-msu.github.io/kepler-gl/  
+(Kepler Github site)[https://leadr-msu.github.io/kepler-gl/]
 
-https://docs.kepler.gl/docs/user-guides   
+(Kepler User Guide from Kepler)[https://docs.kepler.gl/docs/user-guides]
 
  
