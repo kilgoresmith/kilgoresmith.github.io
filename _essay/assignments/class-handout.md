@@ -48,10 +48,10 @@ What does Risam say about the idea of disruption?
 ### *Part 3: Discussing the concrete examples* 
 > “Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections”
 > 
-&nbsp;&nbsp;*What was the goal of this project?*
-&nbsp;&nbsp;*What was the process?*
-&nbsp;&nbsp;*What were the results?*  
-&nbsp;&nbsp;*What are the next steps?*  
+&nbsp;&nbsp;:star:*What was the goal of this project?*
+&nbsp;&nbsp;:star:*What was the process?*
+&nbsp;&nbsp;:star:*What were the results?*  
+&nbsp;&nbsp;:star:*What are the next steps?*  
  
 #### *Other examples from Patricia Murrieta-Flores & Shanmugapriya (2026)* 
 
@@ -107,14 +107,14 @@ The four articles examine power structures in archives and collections and means
 
 Ongoing structural challenges: 
 
-&nbsp;&nbsp;1) Resources. Poor physical and digital infrastructure in marginalized communities outside of capitals or wealthy countries.  
-&nbsp;&nbsp;2) Technical tools. OCR, HTR and LLMs have not been developed or ignore for indigenous languages, which are most in danger of disappearance.  
+&nbsp;&nbsp;:star:1) Resources. Poor physical and digital infrastructure in marginalized communities outside of capitals or wealthy countries.  
+&nbsp;&nbsp;:star:2) Technical tools. OCR, HTR and LLMs have not been developed or ignore for indigenous languages, which are most in danger of disappearance.  
 
-&nbsp;&nbsp;3) Epistemological methodologies. Using Western “archival logics” that are decontextualized and standardized (and therefore non-relational) risks “doing epistemic violence” by “reifying, atomizing, and appropriating.”  
+&nbsp;&nbsp;:star:3) Epistemological methodologies. Using Western “archival logics” that are decontextualized and standardized (and therefore non-relational) risks “doing epistemic violence” by “reifying, atomizing, and appropriating.”  
 
-&nbsp;&nbsp;4) Governance and ownership of data are out of the hands of communities.  
+&nbsp;&nbsp;:star:4) Governance and ownership of data are out of the hands of communities.  
 
-&nbsp;&nbsp;5) Sustainability. Reliance on institutional or grant driven support causes projects to become inaccessible once funding is gone. 
+&nbsp;&nbsp;:star:5) Sustainability. Reliance on institutional or grant driven support causes projects to become inaccessible once funding is gone. 
 
 The four articles’ interventions are “alternative computational humanities practices grounded in epistemic justice, data sovereignty, and community-driven methodology.” 
 
