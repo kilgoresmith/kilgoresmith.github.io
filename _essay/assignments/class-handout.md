@@ -71,7 +71,7 @@ What does Risam say about the idea of disruption?
 [PDF of study guide below](http://kilgoresmith.github.io/assets/img/intro_dh_week_2_matheson_smith_study_guide.pdf)
 
   
-### *1) Patricia Murrieta-Flores, et al, Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections, STAR: Science & Technology of Archaeological Research, 11:1 (2025)* 
+*1) Patricia Murrieta-Flores, et al, Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections, STAR: Science & Technology of Archaeological Research, 11:1 (2025)* 
   
 &nbsp;&nbsp;This article is more “hack” and “stack” than “yack.” The authors described the development and use of “(1) a historical document classifier using and Support Vector Machines (SVMs), and (2) Handwritten Text Recognition (HTR) models trained on 16th- and 17th-centurySpanish manuscripts via Transkribus” (1) for colonial Spanish documents.” Aims to make massive amounts (ie., millions of pages of) previously inaccessible archival materials readable, which due to penmanship, terminology, languages, conventions, etc, needs highly specialized knowledge to decipher.  
 
@@ -94,7 +94,7 @@ DH Tools Used:
      Transkribus – platform for textual transcription using HTR. Allows users to develop their own model for different languages, scripts, etc., which can be shared. Currently 223 public models (158 for handwritten texts), majority are European languages. Some are paid subscriptions. Few can deal with images or indigenous languages.  
 
                    
-### *2) Patricia Murrieta-Flores & Shanmugapriya T. Computational Approaches to Cultural Heritage in the Global South: Infrastructures, Analytics, and Epistemic Justice, Journal of Cultural Analytics. 11:2 (2026) https://culturalanalytics.org/article/id/1510/*  
+*2) Patricia Murrieta-Flores & Shanmugapriya T. Computational Approaches to Cultural Heritage in the Global South: Infrastructures, Analytics, and Epistemic Justice, Journal of Cultural Analytics. 11:2 (2026) https://culturalanalytics.org/article/id/1510/*  
   
      An introduction to a journal issue that is more “yack” (theory) than “hack” (methods), which uses powerful language articulating decolonial themes. The authors assert “data” is not a static “pre-existing corpora”, but “an active, situated construction”. Thus, digital collections are “relational and contested sites of power” since they “make particular worlds legible, contest others, and materially redistribute epistemic authority.”  
 
@@ -120,7 +120,7 @@ The four articles’ interventions are “alternative computational humanities p
 3. A Digital Collection for a Coahuiltecan Ethnohistory. Used OCR, text mining, GIS, and network visualization to build a digital historiography of Coahuiltecan-speaking nations in north Mexico and  
 4. Interpretive Digital Humanities and Colonial Visual Archives. Uses “visual and word embeddings, clustering, and minimum spanning tree visualizations” with materials from the Technique du peuple annamite (Kỹ thuật của người annam) archive to serve “question-generation, critical fabulation, and multivocal interpretation” rather than “extract definitive empirical claims”. 
  
-### *3) Roopika Risam, “Introduction: The Postcolonial Digital Cultural Record,” New Digital Worlds: Postcolonial Digital Humanities in Theory, Praxis, and Pedagogy*   
+*3) Roopika Risam, “Introduction: The Postcolonial Digital Cultural Record,” New Digital Worlds: Postcolonial Digital Humanities in Theory, Praxis, and Pedagogy*   
 
 Puerto Rican communities held a Mapathon in the wake of the 2017 crisis after Hurricane Maria, was an example at the intersection of theory, praxis and pedagogy, which postively affected people’s lives (3). 
 
