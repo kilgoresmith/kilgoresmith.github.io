@@ -27,7 +27,7 @@ Data are units of information.
 ### *Part 1: What are the structural problems in the digital cultural records?*  
 &nbsp;&nbsp;Using both Roopika Risam (2018) and the introduction to the special issue of the Journal of Cultural Analytics (Patricia Murrieta-Flores & Shanmugapriya 2026), think about the ways in which the impact of racism and colonialism becomes legible in digital humanities, such as:  
 
-&nbsp;&nbsp;*Epistemological methodologies*,br> 
+&nbsp;&nbsp;*Epistemological methodologies*,<br> 
 &nbsp;&nbsp;*Universalizing vs local*<br>
 &nbsp;&nbsp;*Technical vs analytic actions*<br>
 &nbsp;&nbsp;*Resources*<br>
