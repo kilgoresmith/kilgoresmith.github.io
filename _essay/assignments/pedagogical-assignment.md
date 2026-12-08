@@ -1,5 +1,5 @@
 ---
-title: Pedagogical Assignment
+title: Pedagogical Assignment - Spacial Data Visualization with Kepler.gl
 order: 7
 part: Assignments
 ---
