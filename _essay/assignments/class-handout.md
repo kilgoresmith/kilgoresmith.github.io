@@ -16,9 +16,13 @@ Maggie Matheson & Michael Smith
 Data are units of information. 
 
 **Cultural Analytics** is the use of large-scale computational methods for humanistic inquiry. 
+
 **Handwritten Text Recognition** (HTR) is the machine reading of handwritten manuscripts, as distinct from OCR (Optical Character Recognition), which is machine reading of text.  
+
 **Convolutional Neural Networks** (CNNs) is a machine deep learning technique allowing high accuracy for HTR (above 90%...).  
+
 **Support Vector Machines** (SVMs) is a “supervised” machine learning algorithm that analyzes data for classification or regression analysis (Wikipedia).  
+
 **Transkribus** is a platform that allows users to develop their own model for HTR in different languages, scripts, etc.  
  
 *Part 1: What are the structural problems in the digital cultural records?*  
