@@ -7,9 +7,9 @@ part: Assignments
 Maggie Matheson & Michael Smith 
 September 1, 2026
  
-*Learning Objective*: Understand the impact of colonialism on the digital cultural record and how scholars can utilize innovative methods that disrupt these epistemologies  
+***Learning Objective***: Understand the impact of colonialism on the digital cultural record and how scholars can utilize innovative methods that disrupt these epistemologies  
  
-***Key Terms***:  
+<ins>**Key Terms**<ins>:  
 **Digital Cultural Record** refers to how cultural features are digitized, preserved, and circulated online  
 Data are units of information. 
 
@@ -52,7 +52,7 @@ What does Risam say about the idea of disruption?
 &nbsp;&nbsp;*What were the results?*  
 &nbsp;&nbsp;*What are the next steps?*  
  
-*Other examples from Patricia Murrieta-Flores & Shanmugapriya (2026)* 
+#### *Other examples from Patricia Murrieta-Flores & Shanmugapriya (2026)* 
 
 ##### 1) Modelling Oral Narratives in Central Veracruz, Mexico - A Digital Itinerant Community-Based Library/Museum  
  -Co-created archive of Nahuatl oral narratives  
