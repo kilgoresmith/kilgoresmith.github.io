@@ -26,15 +26,16 @@ Data are units of information.
 ### *Part 1: What are the structural problems in the digital cultural records?*  
 Using both Roopika Risam (2018) and the introduction to the special issue of the Journal of Cultural Analytics (Patricia Murrieta-Flores & Shanmugapriya 2026), think about the ways in which the impact of racism and colonialism becomes legible in digital humanities, such as:  
 
-Epistemological methodologies 
-Universalizing vs local 
-Technical vs analytic actions 
-Resources 
-Utility of DH  
-Technical tools  
-Governance and ownership 
-Digital landscape 
-Sustainability 
+  *Epistemological methodologies* 
+  *Universalizing vs local* 
+  *Technical vs analytic actions* 
+  *Resources*
+  *Utility of DH*  
+  *Technical tools*  
+  *Governance and ownership* 
+  *Digital landscape*
+  *Sustainability*
+
 How do different aspects of these categories reflect and/or reproduce colonialism in the digital world?  
 
 ### *Part 2: What are the conceptual moves to decolonize DH?*  
@@ -45,10 +46,10 @@ What does Risam say about the idea of disruption?
 *Part 3: Discussing the concrete examples* 
 > “Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections”
 > 
-What was the goal of this project?  
-What was the process? 
-What were the results?  
-What are the next steps?  
+  *What was the goal of this project?*
+  *What was the process?*
+  *What were the results?*  
+  *What are the next steps?*  
  
 *Other examples from Patricia Murrieta-Flores & Shanmugapriya (2026)* 
 
