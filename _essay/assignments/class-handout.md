@@ -117,16 +117,12 @@ Ongoing structural challenges:
 
 The four articles’ interventions are “alternative computational humanities practices grounded in epistemic justice, data sovereignty, and community-driven methodology.” 
 
-Modelling oral narratives in central Veracruz, Mexico. A Digital Itinerant Community-Based Library/Museum that is made up of digital infrastructure for Nahuatl oral narratives, built with community participation in indigenous language. 
-Mapping the intangible in Purulia Chhau. “Interpretive performance mapping”: mapping performances of community based dance troupes in West-Bengal over the year, using ethnography, GIS, and “local spacial categories.” 
-A Digital Collection for a Coahuiltecan Ethnohistory. Used OCR, text mining, GIS, and network visualization to build a digital historiography of Coahuiltecan-speaking nations in north Mexico and  
-Interpretive Digital Humanities and Colonial Visual Archives. Uses “visual and word embeddings, clustering, and minimum spanning tree visualizations” with materials from the Technique du peuple annamite (Kỹ thuật của người annam) archive to serve “question-generation, critical fabulation, and multivocal interpretation” rather than “extract definitive empirical claims”. 
- 
-
+1. Modelling oral narratives in central Veracruz, Mexico. A Digital Itinerant Community-Based Library/Museum that is made up of digital infrastructure for Nahuatl oral narratives, built with community participation in indigenous language. 
+2. Mapping the intangible in Purulia Chhau. “Interpretive performance mapping”: mapping performances of community based dance troupes in West-Bengal over the year, using ethnography, GIS, and “local spacial categories.” 
+3. A Digital Collection for a Coahuiltecan Ethnohistory. Used OCR, text mining, GIS, and network visualization to build a digital historiography of Coahuiltecan-speaking nations in north Mexico and  
+4. Interpretive Digital Humanities and Colonial Visual Archives. Uses “visual and word embeddings, clustering, and minimum spanning tree visualizations” with materials from the Technique du peuple annamite (Kỹ thuật của người annam) archive to serve “question-generation, critical fabulation, and multivocal interpretation” rather than “extract definitive empirical claims”. 
  
 ### *3) Roopika Risam, “Introduction: The Postcolonial Digital Cultural Record,” New Digital Worlds: Postcolonial Digital Humanities in Theory, Praxis, and Pedagogy*   
-
- 
 
 Puerto Rican communities held a Mapathon in the wake of the 2017 crisis after Hurricane Maria, was an example at the intersection of theory, praxis and pedagogy, which postively affected people’s lives (3). 
 
@@ -138,11 +134,11 @@ Questions of intersection of media and humanistic study and how the two fields b
 
 Decolonial computing seeks to realign control of resources and infrastructure from the North to South, relying on Critical Race and Postcolonial Theories, both in terms of “construction and composition” ie., process and content. List of examples (13).  
 
-Yet it is not disrupting DH per se, in and of itself. What is disruption, and is critique of DH attempting to preserve the status quo in academia in a regressive way? (14-15).  If DH scholars don’t take into account their colonial lineages, they may replicate them in how decisions made about what to study and how to analyze them, etc. (15) Postcolonial DH not against DH, but exists in the “flexible spaces between “digital” and “humanities”” (16), a space of creativity, since the D and the H need each other, so move beyond mere disruption (17) 
+Yet it is not disrupting DH per se, in and of itself. What is disruption, and is critique of DH attempting to preserve the status quo in academia in a regressive way? (14-15). If DH scholars don’t take into account their colonial lineages, they may replicate them in how decisions made about what to study and how to analyze them, etc. (15) Postcolonial DH not against DH, but exists in the “flexible spaces between “digital” and “humanities”” (16), a space of creativity, since the D and the H need each other, so move beyond mere disruption (17) 
 
 Questions of Indigenous knowledge in the public domain. DH meant for sustained collaboration, beyond mere representation. Question is not just what but how - recognizing colonialism in creation of knowledge. Scholars must start at the beginning when assessing the dimensions of a project to articulate decolonial aims, contextualization, etc. One approach is based in local knowledge rather than universalizing associated with the internet, since the internet as a fraught domain. There are competing interests - corporate, academic, Aluka - African archive, who owns cultural heritage, don’t uncritically accept epistemologies from the global north. It isn’t just about content, but also about process of knowledge development from a decolonial epistemological perspective, which is all of our responsibility (17). This requires negotiation with the complex legacies of colonial injustices, exemplified by the Livingston Online project. The intervention is both form (process) and content (18-19).  
 
-Summary of postcolonial DH (19), and summaries of the book chapters:  
+Summary of postcolonial DH (19), and <ins>summaries of the book chapters:<ins>  
 
 1. histories of postcolonial studies and DH, and the possibilities for postcolonial DH;  
 2. Postcolonial digital archives that address the replication of colonial violence in archives;  
