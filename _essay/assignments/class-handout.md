@@ -42,19 +42,22 @@ How do different aspects of these categories reflect and/or reproduce colonialis
 *Part 2: What are the conceptual moves to decolonize DH?*  
 What does Risam say about the idea of disruption?   
  
-> “In this context, postcolonial digital humanities is not positioned against digital humanities. Rather, it exists in the flexible spaces between “digital” and “humanities.”” (Risam 16) 
+> “In this context, postcolonial digital humanities is not positioned against digital humanities. Rather, it exists in the flexible spaces between “digital” and “humanities.”” (Risam 16)
+> 
 *Part 3: Discussing the concrete examples* 
-> “Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections” 
+> “Unlocking colonial records with Artificial Intelligence. Achieving the automated transcription of large-scale 16th and 17th-century Latin American historical collections”
+> 
 What was the goal of this project?  
 What was the process? 
 What were the results?  
 What are the next steps?  
  
 *Other examples from Patricia Murrieta-Flores & Shanmugapriya (2026)* 
-Modelling Oral Narratives in Central Veracruz, Mexico - A Digital Itinerant Community-Based Library/Museum  
-Co-created archive of Nahuatl oral narratives  
-Mapping the Intangible: Challenges and Innovations in the Spatial Analysis of Purulia Chhau 
-“Interpretive performance mapping”: mapping performances of community based dance troupes in West-Bengal over the year, using ethnography, GIS, and “local spatial categories.” 
+
+1) Modelling Oral Narratives in Central Veracruz, Mexico - A Digital Itinerant Community-Based Library/Museum  
+2) Co-created archive of Nahuatl oral narratives  
+3) Mapping the Intangible: Challenges and Innovations in the Spatial Analysis of Purulia Chhau 
+4) “Interpretive performance mapping”: mapping performances of community based dance troupes in West-Bengal over the year, using ethnography, GIS, and “local spatial categories.” 
 A Digital Collection for a Coahuiltecan Ethnohistory 
 Used OCR, text mining, GIS, and network visualization to build a digital archive connecting religious records to Coahuiltecan-speaking nations in north Mexico  
 Interpretive Digital Humanities: Social Worlds of Orality, Visual Communication, and Cultural Practice  
@@ -63,7 +66,7 @@ Part 4: Pair and Share – How would you define decolonial / postcolonial / anti
  
  
 
-Week 2 - Study Guide and Notes on Readings 
+**Week 2 - Study Guide and Notes on Readings** 
 
 [PDF of study guide below](http://kilgoresmith.github.io/assets/img/intro_dh_week_2_matheson_smith_study_guide.pdf)
 
