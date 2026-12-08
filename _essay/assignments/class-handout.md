@@ -100,18 +100,15 @@ DH Tools Used:
 
 The four articles examine power structures in archives and collections and means for recapturing agency over them for decolonial purposes. Historically data construction language, infrastructure, and labor concepts (“data production” vs “analysis”) are driven and controlled by Global North. The articles argue that the development of collections and archives can be a corrective act realigning power and agency of Global South actors. 
 
-                  Analysis is not merely the analytics performed on a clean data set after data has been collected, sorted and standardized. “Cultural analytics” include the many steps of intellectual work performed to build the data sets, which are often masked and reproduce historical imbalances of power, as they are hierarchical top-down systems of data extraction from the Global South for analysis in the Global North.  
+     Analysis is not merely the analytics performed on a clean data set after data has been collected, sorted and standardized. “Cultural analytics” include the many steps of intellectual work performed to build the data sets, which are often masked and reproduce historical imbalances of power, as they are hierarchical top-down systems of data extraction from the Global South for analysis in the Global North.  
 
 Ongoing structural challenges: 
 
-&nbsp;&nbsp; :star: 1) Resources. Poor physical and digital infrastructure in marginalized communities outside of capitals or wealthy countries.  
-&nbsp;&nbsp; :star: 2) Technical tools. OCR, HTR and LLMs have not been developed or ignore for indigenous languages, which are most in danger of disappearance.  
-
-&nbsp;&nbsp; :star: 3) Epistemological methodologies. Using Western “archival logics” that are decontextualized and standardized (and therefore non-relational) risks “doing epistemic violence” by “reifying, atomizing, and appropriating.”  
-
-&nbsp;&nbsp; :star: 4) Governance and ownership of data are out of the hands of communities.  
-
-&nbsp;&nbsp; :star: 5) Sustainability. Reliance on institutional or grant driven support causes projects to become inaccessible once funding is gone. 
+&nbsp;&nbsp; :star: 1. Resources. Poor physical and digital infrastructure in marginalized communities outside of capitals or wealthy countries.  
+&nbsp;&nbsp; :star: 2. Technical tools. OCR, HTR and LLMs have not been developed or ignore for indigenous languages, which are most in danger of disappearance.  
+&nbsp;&nbsp; :star: 3. Epistemological methodologies. Using Western “archival logics” that are decontextualized and standardized (and therefore non-relational) risks “doing epistemic violence” by “reifying, atomizing, and appropriating.”  
+&nbsp;&nbsp; :star: 4. Governance and ownership of data are out of the hands of communities.  
+&nbsp;&nbsp; :star: 5. Sustainability. Reliance on institutional or grant driven support causes projects to become inaccessible once funding is gone. 
 
 The four articles’ interventions are “alternative computational humanities practices grounded in epistemic justice, data sovereignty, and community-driven methodology.” 
 
