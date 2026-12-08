@@ -63,9 +63,7 @@ What does Risam say about the idea of disruption?
 ##### 4. Interpretive Digital Humanities: Social Worlds of Orality, Visual Communication, and Cultural Practice<br>
 &nbsp;&nbsp;&nbsp;&nbsp;-Uses “visual and word embeddings, clustering, and minimum spanning tree visualizations” with materials from the Technique du peuple annamite (Kỹ thuật của người annam) archive  
 
-
 ### Part 4: Pair and Share – How would you define decolonial / postcolonial / anticolonial, and how are these different? How does the impact of colonialism and these alternative strategies resonate with your field or work (or not)?  
- 
  
 
 ## **Week 2 - Study Guide and Notes on Readings** 
@@ -87,18 +85,18 @@ Barriers: Poor quality images of digitized texts, overlapping characters. The pu
 
 Handwritten Text Recognition (HTR) – advanced from OCR (Optical Character Recognition), which is machine reading of text. Designed to decipher handwritten manuscripts. 
 
-                Convolutional Neural Networks (CNNs) – machine deep learning technique allowing high accuracy for HTR (above 90%...).  
+     Convolutional Neural Networks (CNNs) – machine deep learning technique allowing high accuracy for HTR (above 90%...).  
 
 Support Vector Machines (SVMs) – a “supervised” machine learning algorithm that analyzes data for classification or regression analysis (Wikipedia). se supervised 
 
 DH Tools Used: 
 
-            Transkribus – platform for textual transcription using HTR. Allows users to develop their own model for different languages, scripts, etc., which can be shared. Currently 223 public models (158 for handwritten texts), majority are European languages. Some are paid subscriptions. Few can deal with images or indigenous languages.  
+     Transkribus – platform for textual transcription using HTR. Allows users to develop their own model for different languages, scripts, etc., which can be shared. Currently 223 public models (158 for handwritten texts), majority are European languages. Some are paid subscriptions. Few can deal with images or indigenous languages.  
 
                    
 ### *2) Patricia Murrieta-Flores & Shanmugapriya T. Computational Approaches to Cultural Heritage in the Global South: Infrastructures, Analytics, and Epistemic Justice, Journal of Cultural Analytics. 11:2 (2026) https://culturalanalytics.org/article/id/1510/*  
   
-                  An introduction to a journal issue that is more “yack” (theory) than “hack” (methods), which uses powerful language articulating decolonial themes. The authors assert “data” is not a static “pre-existing corpora”, but “an active, situated construction”. Thus, digital collections are “relational and contested sites of power” since they “make particular worlds legible, contest others, and materially redistribute epistemic authority.”  
+     An introduction to a journal issue that is more “yack” (theory) than “hack” (methods), which uses powerful language articulating decolonial themes. The authors assert “data” is not a static “pre-existing corpora”, but “an active, situated construction”. Thus, digital collections are “relational and contested sites of power” since they “make particular worlds legible, contest others, and materially redistribute epistemic authority.”  
 
 The four articles examine power structures in archives and collections and means for recapturing agency over them for decolonial purposes. Historically data construction language, infrastructure, and labor concepts (“data production” vs “analysis”) are driven and controlled by Global North. The articles argue that the development of collections and archives can be a corrective act realigning power and agency of Global South actors. 
 
