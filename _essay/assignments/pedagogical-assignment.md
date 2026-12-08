@@ -32,7 +32,7 @@ b. Michael - Plug the Geosource spreadsheet to Open Refine, play around with fun
 
 5. Talk about downfalls/concerns 3-5 minutes 
 
-[ufo_sightings.csv(https://corgis-edu.github.io/corgis/datasets/csv/ufo_sightings/ufo_sightings.csv)
+[ufo_sightings.csv](https://corgis-edu.github.io/corgis/datasets/csv/ufo_sightings/ufo_sightings.csv)
 
 General Kepler intro and demo video from [Kepler](https://www.youtube.com/watch?v=b8wKEY4dlvg)
 
