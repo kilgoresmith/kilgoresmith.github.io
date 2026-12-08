@@ -55,13 +55,13 @@ What does Risam say about the idea of disruption?
  
 #### *Other examples from Patricia Murrieta-Flores & Shanmugapriya (2026)* 
 
-##### 1) Modelling Oral Narratives in Central Veracruz, Mexico - A Digital Itinerant Community-Based Library/Museum  
+##### 1. Modelling Oral Narratives in Central Veracruz, Mexico - A Digital Itinerant Community-Based Library/Museum  
  -Co-created archive of Nahuatl oral narratives  
-##### 2) Mapping the Intangible: Challenges and Innovations in the Spatial Analysis of Purulia Chhau 
+##### 2. Mapping the Intangible: Challenges and Innovations in the Spatial Analysis of Purulia Chhau 
  -“Interpretive performance mapping”: mapping performances of community based dance troupes in West-Bengal over the year, using ethnography, GIS, and “local spatial categories.” 
-##### 3) A Digital Collection for a Coahuiltecan Ethnohistory 
+##### 3. A Digital Collection for a Coahuiltecan Ethnohistory 
  -Used OCR, text mining, GIS, and network visualization to build a digital archive connecting religious records to Coahuiltecan-speaking nations in north Mexico  
-##### 4) Interpretive Digital Humanities: Social Worlds of Orality, Visual Communication, and Cultural Practice  
+##### 4. Interpretive Digital Humanities: Social Worlds of Orality, Visual Communication, and Cultural Practice  
  -Uses “visual and word embeddings, clustering, and minimum spanning tree visualizations” with materials from the Technique du peuple annamite (Kỹ thuật của người annam) archive  
 
 
@@ -145,15 +145,11 @@ Questions of Indigenous knowledge in the public domain. DH meant for sustained c
 
 Summary of postcolonial DH (19), and summaries of the book chapters:  
 
-1) histories of postcolonial studies and DH, and the possibilities for postcolonial DH;  
-
-2) Postcolonial digital archives that address the replication of colonial violence in archives;  
-
-3) Using the logic of diaspora to address organization structures, digital infrastructure and scholar practices developed by and based in the Global North;  
-
-4) Engaging undergraduates to teach them to make postcolonial interventions in digital cultural archives; 
-
-5) What is the “human” in “humanities”? DH as a place for partnership between science and humanities, rather than erasing the human or reducing it to a colonial idea of the human. 
+1. histories of postcolonial studies and DH, and the possibilities for postcolonial DH;  
+2. Postcolonial digital archives that address the replication of colonial violence in archives;  
+3. Using the logic of diaspora to address organization structures, digital infrastructure and scholar practices developed by and based in the Global North;  
+4. Engaging undergraduates to teach them to make postcolonial interventions in digital cultural archives; 
+5. What is the “human” in “humanities”? DH as a place for partnership between science and humanities, rather than erasing the human or reducing it to a colonial idea of the human. 
 
  
 These summaries were prepared for you without the use of any AI assistance. Enjoy! 
