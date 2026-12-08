@@ -5,7 +5,7 @@ part: Assignments
 ---
 
 
-Intro to Digital Humanities -  
+## Intro to Digital Humanities -  
 9/1/2026 - “Data, Archives, & Power” 
 Maggie Matheson & Michael Smith 
  
