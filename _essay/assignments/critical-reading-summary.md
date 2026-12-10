@@ -1,5 +1,5 @@
 ---
-title: Critical Reading Summary: Intersectional Approaches
+title: Critical Reading Summary - Intersectional Approaches
 order: 2
 part: Assignments
 ---
