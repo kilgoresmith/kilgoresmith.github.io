@@ -24,7 +24,8 @@ part: Assignments
   &nbsp;&nbsp;&nbsp;&nbsp;Some of the reasons scholars such as myself turn to digital methods in Buddhist studies are because of a lack of direct access to source materials (such as manuscripts or monuments in politically sensitive areas) and the sheer immensity of the materials to sort through. Local persons in Nepal may have greater direct access to some scholarly resources such as texts, monuments, and the oral tradition, so they can continue to do Buddhist studies in a more traditional way that makes sense for their individual situations. However, those us of who are not working in situ with local scholarly communities continue to find ourselves in need of local scholars to engage with digital methods so that are more able to access their work and insights from afar.
 ### *Conclusion*
   &nbsp;&nbsp;&nbsp;&nbsp;The discussion above has only highlighted a few of the critical issues surrounding the equality and equitability of access to the benefits of digital methods in the Humanities. Attempts to increase awareness of structural imbalances in Academia and address them require scholars to continue to ask critical questions and self-correct where needed. As the use of digital methods increases and the systems and infrastructures to support those tools are developed, continued attention to those imbalances and efforts to mitigate them will be required.  
- ### *References*
+  
+ ### *References*. 
   Catherine D’Ignazio and Lauren Klein. (2020). “Introduction: Why Data Science Needs Feminism,” “Our Values and Our Metrics for Holding Ourselves Accountable,” in *Data Feminism.*  MIT Press. Accessed Dec 10, 2026. https://doi.org/10.7551/mitpress/11805.001.0001
 
   María José Afanador-Llach and Andres Lombana-Bermudez. (2022). Developing New Literacy Skills and Digital Scholarship Infrastructures in the Global South in Global Debates in the Digital Humanities. Accessed Dec 10, 2026. https://muse.jhu.edu/book/100081
