@@ -3,7 +3,7 @@ title: Critical Reading Summary - Intersectional Approaches
 order: 2
 part: Assignments
 ---
-## <font color="red"><center>Thoughts on Critical and Intersectional Approaches</font></center> 
+## <font color="red"><center>Thoughts on Critical and Intersectional Approaches</center> 
 
 How do digital tools, data, archives, and infrastructures reproduce or challenge power? Critical and intersectional approaches to DH question neutrality, expose exclusions and biases, foreground situated knowledges, and promote more just, participatory, and accountable DH scholarship. 
 
