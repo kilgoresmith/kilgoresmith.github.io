@@ -30,4 +30,8 @@ part: Assignments
 ### *Conclusion*
   &nbsp;&nbsp;&nbsp;&nbsp;The discussion above has only highlighted a few of the critical issues surrounding the equality and equitability of access to the benefits of digital methods in the Humanities. Attempts to increase awareness of structural imbalances in Academia and address them require scholars to continue to ask critical questions and self-correct where needed. As the use of digital methods increases and the systems and infrastructures to support those tools are developed, continued attention to those imbalances and efforts to mitigate them will be required.  
 
- 
+ ### *References*
+  Catherine D’Ignazio and Lauren Klein, “Introduction: Why Data Science Needs Feminism,” “Our Values and Our Metrics for Holding Ourselves Accountable,” in Data Feminism  
+
+  María José Afanador-Llach and Andres Lombana-Bermudez, Developing New Literacy Skills and Digital Scholarship Infrastructures in the Global South in Global Debates in the Digital Humanities, 2022.  
+
