@@ -17,4 +17,8 @@ gem 'mini_magick'
 unless Gem.win_platform?
   gem 'image_optim'
   gem 'image_optim_pack'
+gem "bigdecimal"
+gem "logger"
+gem "csv"
+gem "base64"
 end
