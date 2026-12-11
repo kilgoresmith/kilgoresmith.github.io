@@ -4,7 +4,7 @@ order: 9
 part: Assignments
 ---
 
-## *Using Collection Builder to showcase Tibetan manuscripts and associated images.*
+## *Using Collection Builder to showcase Tibetan manuscripts and associated images*
 
 While some academics are content with the small group of experts in their subfields reading and reacting to their work, others may aspire for their work to reach people outside of their narrow scholarly community or the occasional classroom. For the most part, I am in the latter camp, hoping that some of my work may contribute to the living communities of users of the materials with which I work. Since I have significant experiences living in Buddhist and Hindu devotional communities in South Asia, and have developed numerous personal connections with local scholars, I am often thinking about how my own work can speak back to the conversations they are having, as well as support them in some ways to achieve their own objectives. This goal exists in tandem with another personal goal, which is to make work with textual materials in Tibetan more accessible for students by locating, transcribing, collating, translating and commenting on the material. For this demonstration, I have included title pages of manuscripts since they show some artistic qualities in the title borders, as well as some of the types of calligraphic scripts.
 
