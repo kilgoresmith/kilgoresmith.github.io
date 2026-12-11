@@ -6,6 +6,8 @@ part: Assignments
 
 I lived (on and off) for more than two decades in Boudha, a neighborhood in east Kathmandu, and moved to Virginia in the summer of 2025. My wife grew up in Boudha and we keep an apartment there (currently subleased to a friend. Most of the built environment of Boudha has been developed in the past fifty years, but the UNESCO monument in the center of the area, the Boudhanath Stupa, is at least 900 years old (and dates to the 6th century by legend). A stupa (also known as a *chaitya*) is a Buddhist reliquary monument which houses precious and sacred objects, built for the purpose of public worship and merit making. Thus, Tibetans coined the term "chorten" (*mchod rten*) for stupa, which literally means "support for worship."  Wishing to have model of the stupa at home to remind me and my wife of our home away from home, I decided to take advantage of the 3D printers at UVA's Makerspace in the Scholars Lab at Shannon Library.
 
+image courtesy of [Wonders of Nepal](www.wondersofnepal.com).
+
 In order to get the three dimensional image, I searched for "Kathmandu" on [Terraprinter](https://terraprinter.com), a free site that hosts a simple to use tool allowing users to find and extract three dimensional objects such as landscape features and building. To get the image, I used the navigation tools to move around Kathmandu and locate the Boudha Stupa in the Boudha neighborhood, which was not difficult considering its size and prominence. Once I cut out the stupa, I downloaded the 3D image  as an .stl file.
 
 
