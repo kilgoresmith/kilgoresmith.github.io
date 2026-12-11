@@ -35,3 +35,5 @@ I will probably paint it white and decorate it to look like the original, though
 
 ![Boudha Stupa replica with legos](https://kilgoresmith.github.io/assets/img/stupa_with_legos.jpg)
 **Replica with legos. Is the finial in that pile somewhere?**
+
+*Technical note. While making this post I had trouble getting the photos I took to properly show, I think since they were too large. After compression the issue was fixed.
