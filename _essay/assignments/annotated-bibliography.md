@@ -37,27 +37,26 @@ International Workshop on Treebanks and Linguistic Theories (TLT). DOI: https://
 Zach Rowinski, Kurt Keutzer (2016) “Namsel: An Optical Character Recognition System for Tibetan Text”. Himalayan Linguistics. DOI: https://escholarship.org/uc/item/6d5781k5.  
 *Though dated, this article reports the early efforts and successes of developing OCR for Tibetan uchen (headed) texts, including handwritten manuscripts. In some ways, it is useful as a historical report of the development of digital tools for Tibetan manuscripts.*
 
-Rachel M. Griffiths. (2024). “Handwritten Text Recognition (HTR) for Tibetan Manuscripts in Cursive Script.” Revue d’Etudes Tibétaines, no. 72, July 2024, pp. 43-51, 2024/09/26. DOI: https://epub.oeaw.ac.at/?arp=0x003f63e4. 
+Rachel M. Griffiths. (2024). “Handwritten Text Recognition (HTR) for Tibetan Manuscripts in Cursive Script.” Revue d’Etudes Tibétaines, no. 72, July 2024, pp. 43-51, 2024/09/26. DOI: https://epub.oeaw.ac.at/?arp=0x003f63e4.  
 *This article describes some of the challenges digital scholarship has faced in developing tools to work with handwritten cursive Tibetan materials. My own work primarily involves the transcription, collation and translation of handwritten Tibetan language manuscripts, may of which are written in various forms of calligraphy or cursive, which took me a few years to read. Therefore, the results of this article as well are important for my own development of more efficient workflows for distant or “middle” reading of those texts, along with newer tools such as Yigdzin from the Buddhist Digital Resource Center.*
 
-Almogi, O., Dankin, L., Dershowitz, N., & Wolf, L. (2019). A Hackathon for Classical Tibetan. Journal of Data Mining & Digital Humanities, Special Issue on.... https://doi.org/10.46298/jdmdh.2047. 
+Almogi, O., Dankin, L., Dershowitz, N., & Wolf, L. (2019). A Hackathon for Classical Tibetan. Journal of Data Mining & Digital Humanities, Special Issue on.... https://doi.org/10.46298/jdmdh.2047.  
 *This article describes the results of the Hackathon to create digital tools for analyzing Tibetan texts, including developing a stemmer and segmenter. It is useful in its description of some of the earlier challenges facing the development of machine learning tools for analyzing handwritten Tibetan texts.*
 
 
-Buddhist Digital Resource Center. “Transforming Tibetan Text Digitization: BDRC's Groundbreaking OCR Project”. 9 August 28, 2024). https://www.bdrc.io/blog/2024/08/28/transforming-tibetan-text-digitization-bdrcs-groundbreaking-ocr-project/. 
+Buddhist Digital Resource Center. “Transforming Tibetan Text Digitization: BDRC's Groundbreaking OCR Project”. 9 August 28, 2024). https://www.bdrc.io/blog/2024/08/28/transforming-tibetan-text-digitization-bdrcs-groundbreaking-ocr-project/.  
 *This blog article describes the development and release of Yigdzin a new Tibetan Manuscript OCR and HCR tool developed using machine learning. It is available and free to use at https://ocr.bdrc.io/uploads. The purpose of the project is to allow those who have not studied Tibetan calligraphic scripts to be able to transfer them into digitized machine readable documents. Accuracy is insufficient for manuscript collation, but highly useful for distant reading and conducting searches for strings such as named entity recognition and so forth.*
 
 *Section 2: LLM computational methods for studying intertextuality and authorship.*
 
-Sebastian Nehrdich, Kurt Keutze. (2026). “MITRA: A Large-Scale Parallel Corpus and Multilingual Pretrained Language Model for Machine Translation and Semantic Retrieval for Pāli, Sanskrit, Buddhist Chinese, and Tibetan”. DOI: https://arxiv.org/pdf/2601.06400. 
+Sebastian Nehrdich, Kurt Keutze. (2026). “MITRA: A Large-Scale Parallel Corpus and Multilingual Pretrained Language Model for Machine Translation and Semantic Retrieval for Pāli, Sanskrit, Buddhist Chinese, and Tibetan”. DOI: https://arxiv.org/pdf/2601.06400.  
 *This article outlines the effectiveness of MITRA at www.dharmamitra.org, which also offers OCR tools for manuscripts, though the accuracy for handwritten calligraphic manuscripts is low. Dharmamitra searches semantic parallels from millions of pages of digitized Tibetan, Chines, Pali and Sanskrit texts, providing the user summaries related to search strings and lists of text with links to relevant passages along with English translation. The translation tool is especially powerful as it is above 90% accurate in its renderings, though subject to error.*
 
 
 *Section 3: Recent publications on literary analyses of biographies (rnam thar) and songs (mgur) and song collections (mgur ’bum).*
 
 
-Ducher, C. (2019). From Song to Biography and from Biography to Song: The Use of gur in Marpa’s namthar. Life Writing, 17, 205-219. https://doi.org/10.1080/14484528.2019.1621444.
-
+Ducher, C. (2019). From Song to Biography and from Biography to Song: The Use of gur in Marpa’s namthar. Life Writing, 17, 205-219. https://doi.org/10.1080/14484528.2019.1621444.  
 *This article on the biographies and songs of Marpa Lotsawa investigates a key question that I broach in my MA Thesis on Orgyan Tenzin’s short biography and will play a part of the investigation of Orgyan Tenzin (and others’) song collections in my dissertation: the relationship between song collections and biographies, and the functions of song (mgur) in the transmission of religious ideas, ethics, and practice. The authors explore some of the historical and literary antecedents of Marpa’s songs from Tīlopa’s dohās and the use of those songs in the development of his many biographies, describing the importance of songs and biographies in Tibetan Buddhist tradition.*
 
 
