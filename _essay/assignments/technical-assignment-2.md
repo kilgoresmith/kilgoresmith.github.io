@@ -14,7 +14,8 @@ In order to build the collection, I followed the steps provided in Brandon's sli
 
 I initially skipped creating columns for "thumbs" and "small" since I did not think they were necessary. Thanks to Brandon for the technical assistance!
 
-[Advice from Collection Builder if using one's own images]
+[Advice from Collection Builder if using one's own images](https://kilgoresmith.github.io/assets/img/cb_image.png)
+**I'm not sure if I had to do this but I did...**
 
 [The Tibetan Manuscript tile page demo collection](https://kilgoresmith.github.io/browse.html)
 **A simple example of a Collection of Tibetan manuscripts title pages.**
