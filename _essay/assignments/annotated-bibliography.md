@@ -14,7 +14,7 @@ Prompt 1. “Digital Humanities approaches in Tibetan language Buddhist Studies 
 	
 **Summary results:** Consensus’ summary included citations to specific articles as examples and a self-generated chart of four Tibetan digital corpus development projects. grouped findings into three categories: 1) Digitization pipelines to make texts machine readable, 2) “computational methods for tracing intertextuality and authorship” and 3) digital documentation of contemporary folk and song. A fourth category not explicitly identified by Consensus’ summary but featured in its results include articles about literary analysis and textual and intellectual historical developments of song (mgur) and biography (rnam thar) that do not explicitly investigate questions of intertextuality or authorship. Consensus concluded Categories 1 and 2 are most applicable to my research topics. 
 
-**Section 1:** Recent publications reporting on large scale digitization efforts including advances and applications of OCR and HTR (handwritten text recognition) for handwritten Tibetan manuscripts.
+***Section 1:*** Recent publications reporting on large scale digitization efforts including advances and applications of OCR and HTR (handwritten text recognition) for handwritten Tibetan manuscripts.
 
 **Project	Method	Literary Scope**
 PACTib	Annotated diachronic corpus	166M tokens, 11th c.–present Meelen2020
@@ -47,13 +47,13 @@ Almogi, O., Dankin, L., Dershowitz, N., & Wolf, L. (2019). A Hackathon for Class
 Buddhist Digital Resource Center. “Transforming Tibetan Text Digitization: BDRC's Groundbreaking OCR Project”. 9 August 28, 2024). https://www.bdrc.io/blog/2024/08/28/transforming-tibetan-text-digitization-bdrcs-groundbreaking-ocr-project/.  
 *This blog article describes the development and release of Yigdzin a new Tibetan Manuscript OCR and HCR tool developed using machine learning. It is available and free to use at https://ocr.bdrc.io/uploads. The purpose of the project is to allow those who have not studied Tibetan calligraphic scripts to be able to transfer them into digitized machine readable documents. Accuracy is insufficient for manuscript collation, but highly useful for distant reading and conducting searches for strings such as named entity recognition and so forth.*
 
-* **Section 2: LLM computational methods for studying intertextuality and authorship.** *
+***Section 2: LLM computational methods for studying intertextuality and authorship.***
 
 Sebastian Nehrdich, Kurt Keutze. (2026). “MITRA: A Large-Scale Parallel Corpus and Multilingual Pretrained Language Model for Machine Translation and Semantic Retrieval for Pāli, Sanskrit, Buddhist Chinese, and Tibetan”. DOI: https://arxiv.org/pdf/2601.06400.  
 *This article outlines the effectiveness of MITRA at www.dharmamitra.org, which also offers OCR tools for manuscripts, though the accuracy for handwritten calligraphic manuscripts is low. Dharmamitra searches semantic parallels from millions of pages of digitized Tibetan, Chines, Pali and Sanskrit texts, providing the user summaries related to search strings and lists of text with links to relevant passages along with English translation. The translation tool is especially powerful as it is above 90% accurate in its renderings, though subject to error.*
 
 
-*Section 3: Recent publications on literary analyses of biographies (rnam thar) and songs (mgur) and song collections (mgur ’bum).*
+***Section 3: Recent publications on literary analyses of biographies (rnam thar) and songs (mgur) and song collections (mgur ’bum).***
 
 
 Ducher, C. (2019). From Song to Biography and from Biography to Song: The Use of gur in Marpa’s namthar. Life Writing, 17, 205-219. https://doi.org/10.1080/14484528.2019.1621444.  
@@ -65,7 +65,7 @@ Machine learning techniques in Tibetan Buddhist visual arts: thangka painting
 Zhang, H., & Hajianfard, R. (2026). Construction of Thangka Cultural Knowledge Graph and Cross-regional Inheritance Application. Journal of Humanities and Cultural Studies, 1, 37-41. https://doi.org/10.54097/wztmad74.  
 *This article describes the challenges of interpreting and teaching information from Tibetan Buddhist religious visual arts such as thangka paintings out of their traditional cultural contexts in monasteries, temples, shrines and so forth. After years of effort digitizing 2 and 3 dimensional cultural heritage objects and art, most persons now encounter images thangkas and statues in digital formats including museum collections and online art databases. The authors describe initial success with developing a tool they call the Thangka Cultural Knowledge Graph Platform (TCKGP) that uses Knowledge Graph technology to retrieve semantic information on the images sourced from numerous data archives. The platform offers a higher performing tool as a machine readable tool for Tibetan thangka lineage, history, iconography, and so forth. The author discusses three scenarios where the tool may be useful: museum digital curation, online artist training, and cultural education.*
 
-*Section 4: Other sources:*
+***Section 4: Other sources:***
 
 Religious Studies
 
