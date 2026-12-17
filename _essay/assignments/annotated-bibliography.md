@@ -1,5 +1,5 @@
 ---
-title: Annotated Bibliography - DH Tibetan Studies Projects
+title: Annotated Bibliography - DH Tibetan Textual Studies Projects
 order: 6
 part: Assignments
 ---
@@ -67,24 +67,38 @@ Zhang, H., & Hajianfard, R. (2026). Construction of Thangka Cultural Knowledge G
 
 ***Section 4: Other sources:***
 
-Religious Studies
+General Religious Studies
 
 Introductions to Digital Humanities – Religion
 Edited by Claire Clivaz, Charles M. Ess, Gregory Price Grieve, Kristian Petersen and Sally Promey, Volume 2, 2021
  
-in Introductions to Digital Humanities – Religion. Edited by Claire Clivaz, Charles M. Ess, Gregory Price Grieve, Kristian Petersen and Sally Promey, Volume 2, 2021:
-Lincoln A. Mullen
-The Making of America’s Public Bible: Computational Text Analysis for
-Religious History 31
-Frederik Elwert
 
-Network Analysis of Religious Texts. Case Studies on Ancient Egyptian and
-Indian Religion 53
+Lincoln A. Mullen. "The Making of America’s Public Bible: Computational Text Analysis for Religious History" in Introductions to Digital Humanities – Religion. Edited by Claire Clivaz, Charles M. Ess, Gregory Price Grieve, Kristian Petersen and Sally Promey, Volume 2, 2021: 31
+
+
+Frederik Elwert. "Network Analysis of Religious Texts." Case Studies on Ancient Egyptian and Indian Religion.
 
 Buddhist Studies
-Marcus Bingenheimer. “Digital Tools for Buddhist Studies” in Introductions to Digital Humanities – Religion. Edited by Claire Clivaz, Charles M. Ess, Gregory Price Grieve, Kristian Petersen and Sally Promey, Volume 2, 2021, 3-29.
 
-Andrew Quintman and Kurtis R. Schaeffer. “Synthesizing Image and Text in the Life of the Buddha” in Introductions to Digital Humanities – Religion. Edited by Claire Clivaz, Charles M. Ess, Gregory Price Grieve, Kristian Petersen and Sally Promey, Volume 2, 2021,97-118.
+Marcus Bingenheimer. “Digital Tools for Buddhist Studies” in Introductions to Digital Humanities – Religion. Edited by Claire Clivaz, Charles M. Ess, Gregory Price Grieve, Kristian Petersen and Sally Promey, Volume 2, 2021, 3-29.
+*This chapter discusses three types of digital work in Buddhist studies: 1) digital editions, 2) digital tools (dictionaries, bibliographies, catalogues, etc.), and 3) the application of computational methods on data.*
+*1. Digital Editions. Gives and overview of digital online collections of Buddhist canonical texts in Pāli, Chinese, Tibetan, Sanskrit, and “Thematic Collections” organized around geography, individual collections, topics or genres. The authors classify and discuss the canonical projects in terms of the Pāli Canon, Chinese Canon, Tibetan Canon, Sanskrit Canons, Thematic Collections, and Multilingual Projects.*
+*2. Digital Tools for Scholarship. 
+This section of the chapter provides an overview of projects that have been developed for translators and scholars of Buddhist Studies, though with the advent of LLMs, including bespoke LLMs for Buddhist textual work such as dharmamitra.org, this list of tool is already somewhat dated. They list projects related to lexicography, searchable catalogues, and online bibliographies (and bibliographies of bibliographies!).*
+
+*3. Application of computational methods on data.
+The final section of the chapter discusses DH computational methods that are new and in flux, including those borrowed from other disciplines. An example is the TACL (“Textual Analysis for Corpus Linguistics”) developed by Michael Radich and Jamie Norrish, Geographic and SNA projects, and “Historical network analysis that can help us to identify key-players or cliques in past and present Buddhist networks, and answer questions regarding patronage or the flow of information over time through the networks of monastic and lay-practitioners” (25-26).*
+*Bingenheimer’s bibliography could be useful for my work. His list of Digital Canonical Projects for Tibetan is limited, since it leaves out the 84000 project (www.84000.co), Khyentse Vision Project, and Tsadra Foundation’s online repository (www.tsadra.org).
+The social network or mapping project at Dharma Drum’s Library and Information visualization platform would be a possible model to emulate in the future.* 
+
+Quintman, Andrew & Schaeffer, Kurtis R. “Synthesizing Image and Text in the Life of the Buddha.” In Digital Humanities and Research Methods in Religious Studies: An Introduction. Edited by Christopher D. Cantwell and Kristian Petersen. Vol. 2. 2021. De Gruyter: Boston. 97-118.
+
+*This project co-directed by UVA Religious Studies professor Kurtis Schaefffer opens with a discussion of the challenge of studying visual art with their associated literatures in original contexts. The ask how can we improve the academic study of religious visual arts together with their associated literatures and their institutional contexts, when those contexts are far away from the classroom and the images are disassociated with their literary foundations?
+What new digital tools or platforms can be developed for teaching and research of related Buddhists images and texts?
+Reacts to new turn in humanities to broaden scope of textual studies to “visual, material and performance subcultures” (97), in order to move beyond mere philology in Buddhist Studies, which now studies visual, performance, and material culture alongside textual studies. 
+Used Mirador suite to annotated the images with multiple layers and linked particular points and regions of the images to portions of texts.*
+
+*My research, which is primarily textual, could incorporate images of historical figures into the display of the narration of biographies I translate and comment upon. An image mapping application such as Story Maps might be a useful way to guide an online reader through the images in a similar way to this project about the Life of the Buddha.*
 
 Computational Analysis Methods and Tools:
 
